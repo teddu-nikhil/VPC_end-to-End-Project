@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AWS Project 02 - VPC + EC2</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="brand">
+          <div class="brand__logo">AWS</div>
+          <div>
+            <div class="brand__name">Project 02</div>
+            <div class="brand__tag">VPC Networking + EC2 deployment</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main">
+      <section class="hero">
+        <h1>VPC is connected. Now deploy.</h1>
+        <p class="muted">
+          If you see this page, your EC2 instance in the <b>Public subnet</b> is serving HTML from
+          <span class="mono">/var/www/html</span>.
+        </p>
+        <div class="tip">
+          Private subnet traffic uses <b>NAT</b> for outbound internet, and direct inbound is blocked by design.
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+
